@@ -18,7 +18,7 @@ isEven = friends % 2 === 0;
 //check if the wallet has enough money to pay the share and if the bill is greater than 0
 const canPay = wallet >= share && bill > 0;
 
-// console.log(Number("ten")) //NaN not a valid numeric representation
+const invalidNumber = Number("ten"); //NaN not a valid numeric representation
 
 console.log("Total bill:", bill);
 console.log("Wallet amount:", wallet);
@@ -27,4 +27,5 @@ console.log("Each friend pays:", share);
 console.log("Remaining amount:", remainder);
 console.log("Is friends count even?", isEven);
 console.log("Can pay?", canPay);
+console.log('Number("ten"):', invalidNumber);
 
